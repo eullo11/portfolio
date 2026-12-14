@@ -1,0 +1,258 @@
+/* ===== 공통 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+button {
+    cursor: pointer;
+}
+
+section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3b82f6;
+    color: white;
+}
+
+/* ===== Header ===== */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+/* 2단 메뉴 */
+.has-sub {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    width: 120px;
+    background-color: white;
+    padding: 10px;
+}
+
+.submenu.open {
+    display: block;
+}
+
+/* 햄버거 버튼은 PC에서 숨김 */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px 0;
+    background-color: #333;
+}
+
+/* ===== Hero ===== */
+.hero {
+    max-width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #f3f4f6;
+}
+
+/* ===== About ===== */
+.about-body {
+    display: flex;
+    gap: 30px;
+}
+
+.about-body img {
+    width: 250px;
+}
+
+.tab-list {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.tab-btn {
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    background-color: white;
+}
+
+.tab-btn.active {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.tab-panel {
+    display: none;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+/* ===== Skills ===== */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-item {
+    padding: 8px 16px;
+    background-color: #f3f4f6;
+}
+
+/* ===== Projects ===== */
+.project-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ===== Contact ===== */
+.contact-list li {
+    margin-bottom: 8px;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f3f4f6;
+}
+
+/* ===== 모달 ===== */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    background: none;
+    border: none;
+}
+
+/* ===== 반응형 (768px 이하) ===== */
+@media (max-width: 768px) {
+
+    /* 햄버거 버튼 보이기 */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* 메뉴는 숨겼다가 open 클래스가 붙으면 보이기 */
+    .gnb {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+    }
+
+    .gnb.open {
+        display: block;
+    }
+
+    .menu {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .submenu {
+        position: static;
+    }
+
+    /* About 세로 배치 */
+    .about-body {
+        flex-direction: column;
+    }
+
+    .about-body img {
+        width: 100%;
+    }
+}
