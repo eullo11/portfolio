@@ -4,66 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>주정민 포트폴리오</title>
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="css/Style.css">
 </head>
-
 <body>
+    <header class="header">
+        <a href="#hero">주정민 포트폴리오</a>
 
-    <!-- ===== Header ===== -->
-    <header class="site-header">
-        <a href="#hero" class="logo">주정민 포트폴리오</a>
-
-        <!-- 햄버거 버튼 (모바일) -->
-        <button class="menu-toggle">
+        <!-- 햄버거 버튼 만들기 -->
+        <button class="hamburger">
             <span></span>
             <span></span>
             <span></span>
         </button>
 
-        <nav class="gnb">
+        <nav class="navigation">
             <ul class="menu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
-
-                <!-- 2단 메뉴 -->
-                <li class="has-sub">
-                    <a href="#projects" class="sub-toggle">작품</a>
-                    <ul class="submenu">
-                        <li><a href="#projects">하위 메뉴 1</a></li>
-                        <li><a href="#projects">하위 메뉴 2</a></li>
-                    </ul>
-                </li>
-
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
-
     <main>
-
-        <!-- ===== Hero ===== -->
         <section id="hero" class="hero">
-            <h1>주정민</h1>
-            <p>나만의 길을 만들어가는 사람</p>
-            <a href="#projects" class="btn">이력 보기</a>
+            <h1 class="up">주정민</h1>
+            <p class="up">나만의 길을 만들어가는 사람</p>
+            <a href="#projects" class="button_hero up">이력 보기</a>
         </section>
 
-        <!-- ===== About ===== -->
-        <section id="about" class="about" data-aos="fade-up">
+        <section id="about" class="about">
             <h2>About</h2>
-            <div class="about-body">
+            <div class="about_body">
                 <img src="images/프로필사진.jpg" alt="내 프로필 사진">
 
-                <div class="tabs">
-                    <ul class="tab-list">
-                        <li><button class="tab-btn active" data-tab="tab-intro">자기소개</button></li>
-                        <li><button class="tab-btn" data-tab="tab-major">학력</button></li>
+                <div class="intro">
+                    <ul class="intro_list">
+                        <li><button class="intro_button active">자기소개</button></li>
+                        <li><button class="intro_button">학력</button></li>
                     </ul>
 
-                    <div id="tab-intro" class="tab-panel active" data-aos="fade-up">
-                        <p>삼육대학교 컴퓨터공학부 스프트웨어전공 2학년 재학중인 주정민입니다.</p>
+                    <div class="intro_intro active">
+                        <p>삼육대학교 컴퓨터공학부 소프트웨어전공 2학년 재학중인 주정민입니다.</p>
                         <p>이번 학기에 HTML, CSS, JavaScript를 배우며 메뉴, 탭, 모달 같은 기능을 직접 만들어 봤습니다. </p>
                         <p>앞으로는 더 다양한 프로젝트를 만들어 보고 싶습니다.</p>
                         <br>
@@ -75,7 +58,7 @@
                         <p>아직 부족하지만 노력하여 저만의 길을 만들어</p>
                         <p>더 나은 서비스를 개발하는 개발자가 되고 싶습니다.</p>
                     </div>
-                    <div id="tab-major" class="tab-panel" data-aos="fade-up">
+                    <div class="intro_intro">
                         <p>- 한천중학교 제 23회 졸업(~2020.02)</p>
                         <p>- 서라벌고등학교 67기 졸업(~2023.02)</p>
                         <p>- 삼육대학교 컴퓨터공학과 소프트웨어전공 2학년 재학중(2023.03~)</p>
@@ -84,91 +67,88 @@
             </div>
         </section>
 
-        <!-- ===== Skills ===== -->
         <section id="skills" class="skills">
             <h2>Skills</h2>
-            <ul class="skill-list" data-aos="fade-up">
-                <li class="skill-item">한국커피협회 커피바리스타2급자격증</li>
-                <li class="skill-item">네트워크관리사 2급자격증</li>
-                <li class="skill-item">OPIc IM 2</li>
-                <li class="skill-item">Google Analytics Certification 4</li>
-                <li class="skill-item">SQLD(예정)</li>
-                <li class="skill-item">HTML5</li>
-                <li class="skill-item">CSS</li>
-                <li class="skill-item">JavaScript</li>
-                <li class="skill-item">Java</li>
-                <li class="skill-item">C언어</li>
+            <ul class="skill_list">
+                <li class="skill_square">한국커피협회 커피바리스타2급 자격증</li>
+                <li class="skill_square">네트워크관리사 2급 자격증</li>
+                <li class="skill_square">OPIc IM 2</li>
+                <li class="skill_square">Google Analytics Certification 4</li>
+                <li class="skill_square">SQLD(예정)</li>
+                <li class="skill_square">HTML5</li>
+                <li class="skill_square">CSS</li>
+                <li class="skill_square">JavaScript</li>
+                <li class="skill_square">Java</li>
+                <li class="skill_square">C언어</li>
             </ul>
         </section>
 
-        <!-- ===== Projects ===== -->
         <section id="projects" class="projects">
-            <h2>Projects</h2>
+            <h2>projects</h2>
 
+            <!-- 스위퍼 코드 시 작 -->
             <div class="swiper project-swiper">
                 <div class="swiper-wrapper">
 
-                    <article class="swiper-slide project-card" data-modal="modal-1">
-                        <img src="images/SQL.png" alt="작품 1 사진">
-                        <h3>자바(JAVA) MySql 데이터베이스 활용</h3>
-                        <p>MariaDB 환경에서 SQL을 활용한 데이터베이스 구축 및 활용</p>
+                    <article class="swiper-slide project_card">
+                        <img src="images/SQL.png" alt="Projects_1">
+                        <h3>자바(Java) MySql 데이터베이스 활용</h3>
+                        <p>MariaDB에서 SQL db 활용</p>
                     </article>
 
-                    <article class="swiper-slide project-card" data-modal="modal-2">
-                        <img src="images/노원센터.png" alt="작품 2 사진">
+                    <article class="swiper-slide project_card">
+                        <img src="images/노원센터.png" alt="Projects_2">
                         <h3>노원여성인력개발센터</h3>
-                        <p>총무팀_계약직 1년(2025.10.20 ~ 2026.10.19)</p>
+                        <p>총무팀 계약직 1년(2025.10.20 ~ 2026.10.19)</p>
                     </article>
 
-                    <article class="swiper-slide project-card" data-modal="modal-3">
-                        <img src="images/네이처베이시스.png" alt="작품 3 사진">
+                    <article class="swiper-slide project_card">
+                        <img src="images/네이처베이시스.png" alt="Projects_3">
                         <h3>건강기능식품 브랜드 네이처베이시스</h3>
                         <p>2026. 01 ~ 현재 영업중</p>
                     </article>
 
                 </div>
 
+                <!-- 스위퍼 사용을 위한 html 코드 추가 -->
                 <div class="swiper-button-prev"></div>
                 <div class="swiper-button-next"></div>
-                <div class="swiper-pagination"></div>
             </div>
         </section>
-
-        <!-- ===== Contact ===== -->
-        <section id="contact" class="contact" data-aos="fade-up">
+        
+        <section id="contact" class="contact">
             <h2>Contact</h2>
-            <ul class="contact-list">
+            <ul class="contact_list">
                 <li>이메일: 📮evenyouf0@email.com</li>
-                <li>인스타그램: 📷@o4._ju</li>
+                <li>인스타그램: 📷@o4_.ju</li>
             </ul>
         </section>
-
     </main>
 
-    <!-- ===== 모달 (카드 개수만큼) ===== -->
-    <div id="modal-1" class="modal">
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <img src="images/SQL모달.png" alt="작품 1 사진">
+    <!-- ===== 모달 html 코드 시 작 ===== -->
+    <div class="modal">
+        <div class="modal_square up">
+            <button class="modal_close"> x </button>
+            <img src="images/SQL모달.png" alt="porject_1 사진">
             <h3>SQL 기반 데이터베이스 활용</h3>
-            <p>- MariaDB(MySQL) 환경에서 데이터베이스 생성 및 관리</p>
-            <p>- SQL 명령어를 활용한 데이터 조회 및 조작</p>
-            <p>- CREATE, INSERT, SELECT 등 기본 SQL 구문 활용</p>
-            <p>- 테이블 생성 및 데이터 삽입 실습  </p>
-            <p>- 데이터 수정(UPDATE) 및 삭제(DELETE) 실습</p>
-            <p>- 데이터베이스의 기본 구조와 동작 원리 이해 </p>
+            <p>- MariaDB에서 데이터베이스 생성 및 관리</p>
+            <p>- SQL 데이터 조회하기</p>
+            <p>- CREATE, INSERT, SELECT 등의 명령어 활용하기</p>
+            <p>- 테이블 생성과 패스워드 생성 등 </p>
+            <p>- 데이터 수정_Update / 데이터 삭제_Delete 활용</p>
+            <p>- 데이터베이스의 기본 구조와 이해 실습 </p>
         </div>
     </div>
 
-    <div id="modal-2" class="modal">
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <img src="images/노원센터모달.png" alt="작품 2 사진">
-            <h3>총무팀 팀원</h3>
-            <p>- 야간운영 프로그램 총괄 담당</p>
-            <p>- 월별 영수증 기입 및 엑셀화</p>
+    <div class="modal">
+        <div class="modal_square up">
+            <button class="modal_close"> x </button>
+            <img src="images/노원센터모달.png" alt="porject_2 사진">
+            <h3>센터 운영 및 SNS 마케팅 담당</h3>
+            <p>- 서울특별시 & 성평등가족부 보조금으로 운영되는 영리 단체</p>
+            <p>- 고용노동부 국민내일배움과정강의 야간 프로그램 담당</p>
             <p>- 성평등가족부 국비지원 강의 담당</p>
-            <p>- AI 활용 영상 제작 및 편집  </p>
+            <p>- AI 활용 영상 제작 및 편집 </p>
             <p>- 인스타, 블로그 마케팅 담당</p>
             <p>** 인스타 마케팅 담당 후 2개월만에 </p>
             <p>** 전월대비 조회수 2400% ++</p>
@@ -176,16 +156,15 @@
         </div>
     </div>
 
-    <div id="modal-3" class="modal">
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <img src="images/네이처베이시스모달.png" alt="작품 3 사진">
-            <h3>초록입홍합브랜드_네이처베이시스</h3>
+    <div class="modal">
+        <div class="modal_square up">
+            <button class="modal_close"> x </button>
+            <img src="images/네이처베이시스모달.png" alt="porject_3 사진">
+            <h3>건기식 브랜드 네이처베이시스</h3>
             <p>- 자체 브랜드 자사몰 운영중</p>
             <p>- 반응형 웹사이트 제작 및 배너 제작</p>
-            <p>- 개업 3달만에 언론 보도</p>
+            <p>- 개업 3달만에 뉴스 언론 보도</p>
             <p>- 뉴질랜드 직배송 운영중</p>
-            <p>- 뉴질랜드 현지 유통 중</p>
             <p>- GMP 인증 및 FCP 인증 공장 제작</p>
             <p>- HACCP 인증</p>
             <p>- 현 매출 월 180만원 ++</p>
@@ -193,12 +172,11 @@
         </div>
     </div>
 
-    <!-- ===== Footer ===== -->
-    <footer class="site-footer">
+    <footer id="footer" class="footer">
         <p>삼육대학교 2023100918 컴퓨터공학부 소프트웨어전공 주정민</p>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- 스위퍼 코드 라이브러리 불 러 오 기-->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
     <script src="js/script.js"></script>
